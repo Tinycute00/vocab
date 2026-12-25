@@ -4,10 +4,12 @@ An agent skill that guides AI coding and product agents to identify the relevant
 
 ## Install
 
-Clone directly into your agent skills directory:
+From the directory containing this README and `SKILL.md`, copy the skill into
+your agent's skill directory:
 
 ```bash
-git clone https://github.com/undefined.git ~/.agents/skills/vocab
+mkdir -p "$HOME/.agents/skills/vocab"
+cp SKILL.md "$HOME/.agents/skills/vocab/SKILL.md"
 ```
 
 ## How It Works
